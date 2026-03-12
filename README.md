@@ -1,7 +1,7 @@
 # Hi 👋, I'm Surawut Thangjun
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&width=435&lines=Full+Stack+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00BFFF&center=true&width=435&lines=Full+Stack+Developer;Data+Science+%26+AI+Enthusiast" alt="Typing SVG" />
 </p>
 
 ---
